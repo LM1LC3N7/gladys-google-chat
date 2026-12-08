@@ -139,3 +139,5 @@ If `/data` cannot be read when the integration starts, messages still go; the
 refusals, pauses and messages learnt since the start are kept in memory, but
 those kept from before the restart are unknown until `/data` is read again
 (every 10 s).
+
+Google Chat and its logo are trademarks of Google LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Google LLC.

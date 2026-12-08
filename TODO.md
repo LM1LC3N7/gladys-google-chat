@@ -49,3 +49,4 @@
   after a posted one, the scene action answers `posted: true`,
   `deduplicated: true`.
 - Mentions typed in a text (`<users/…>`) are turned into plain `@…`.
+- 2026-12-08 — Logo: forbidden; Google's brand terms https://partnermarketinghub.withgoogle.com/brands/google/trademarks-and-terms/terms-and-conditions/ (redirect of about.google/brand-resource-center/) require approval of a Google permission request before any use of the Google Brand Features, and require a trademark notice 'of Google LLC' (holder read there); no logo placed, notice kept.

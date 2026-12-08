@@ -152,3 +152,5 @@ Si `/data` est illisible au démarrage, les messages partent quand même ; les
 refus, pauses et messages appris depuis le démarrage sont gardés en mémoire,
 mais ceux d'avant le redémarrage restent inconnus jusqu'à la relecture de
 `/data` (toutes les 10 s).
+
+Google Chat et son logo sont des marques de Google LLC. Cette intégration est non officielle, sans lien avec Google LLC ni approuvée par Google LLC.
